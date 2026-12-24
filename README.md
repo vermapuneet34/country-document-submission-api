@@ -2,7 +2,6 @@
 
 Backend take-home for a simplified country document workflow. Country Editors prepare a submission, an assigned Country Reviewer approves or returns it, and the Editor then records country distribution.
 
-This repository is source only. It is not initialized as a git repository.
 
 ## What this service does
 
