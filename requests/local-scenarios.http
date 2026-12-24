@@ -1,0 +1,106 @@
+@baseUrl = http://localhost:5088
+@editor = editor.alderwyn
+@reviewer = reviewer.alderwyn.maya
+@otherReviewer = reviewer.alderwyn.jonas
+@otherCountryEditor = editor.brindara
+
+### Health
+GET {{baseUrl}}/health
+
+### Current user
+GET {{baseUrl}}/api/current-user
+X-User-Id: {{editor}}
+
+### Eligible reviewers for Alderwyn editor
+GET {{baseUrl}}/api/reviewers
+X-User-Id: {{editor}}
+
+### Create submission
+# @name create
+POST {{baseUrl}}/api/submissions
+X-User-Id: {{editor}}
+Content-Type: application/json
+
+{
+  "title": "Alderwyn fictional water safety brief"
+}
+
+### Upload decision document
+POST {{baseUrl}}/api/submissions/{{create.response.body.id}}/document
+X-User-Id: {{editor}}
+Content-Type: multipart/form-data; boundary=boundary
+
+--boundary
+Content-Disposition: form-data; name="file"; filename="alderwyn-decision-v1.pdf"
+Content-Type: application/pdf
+
+< ../samples/alderwyn-decision-v1.pdf
+--boundary--
+
+### Assign reviewer Maya
+PUT {{baseUrl}}/api/submissions/{{create.response.body.id}}/reviewer
+X-User-Id: {{editor}}
+Content-Type: application/json
+
+{
+  "reviewerId": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa2"
+}
+
+### Submit country decision
+POST {{baseUrl}}/api/submissions/{{create.response.body.id}}/decision/submit
+X-User-Id: {{editor}}
+
+### Unassigned reviewer cannot approve
+POST {{baseUrl}}/api/submissions/{{create.response.body.id}}/decision/approve
+X-User-Id: {{otherReviewer}}
+
+### Other country cannot read
+GET {{baseUrl}}/api/submissions/{{create.response.body.id}}
+X-User-Id: {{otherCountryEditor}}
+
+### Assigned reviewer returns for revision
+POST {{baseUrl}}/api/submissions/{{create.response.body.id}}/decision/return
+X-User-Id: {{reviewer}}
+Content-Type: application/json
+
+{
+  "comment": "Please add the annex."
+}
+
+### Revise document
+POST {{baseUrl}}/api/submissions/{{create.response.body.id}}/document
+X-User-Id: {{editor}}
+Content-Type: multipart/form-data; boundary=boundary
+
+--boundary
+Content-Disposition: form-data; name="file"; filename="alderwyn-decision-v2.pdf"
+Content-Type: application/pdf
+
+< ../samples/alderwyn-decision-v2.pdf
+--boundary--
+
+### Resubmit decision
+POST {{baseUrl}}/api/submissions/{{create.response.body.id}}/decision/submit
+X-User-Id: {{editor}}
+
+### Snapshot history
+GET {{baseUrl}}/api/submissions/{{create.response.body.id}}/snapshots
+X-User-Id: {{editor}}
+
+### Approve
+POST {{baseUrl}}/api/submissions/{{create.response.body.id}}/decision/approve
+X-User-Id: {{reviewer}}
+
+### Complete distribution
+POST {{baseUrl}}/api/submissions/{{create.response.body.id}}/distribution
+X-User-Id: {{editor}}
+Content-Type: application/json
+
+{
+  "recipientName": "Alderwyn Ministry Desk",
+  "recipientEmail": "desk@alderwyn.example"
+}
+
+### Audit trail
+GET {{baseUrl}}/api/submissions/{{create.response.body.id}}/audit
+X-User-Id: {{editor}}

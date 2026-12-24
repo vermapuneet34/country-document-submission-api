@@ -1,0 +1,11 @@
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Domain\bin\Debug\net10.0\CountryDocumentSubmission.Domain.deps.json
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Domain\bin\Debug\net10.0\CountryDocumentSubmission.Domain.dll
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Domain\bin\Debug\net10.0\CountryDocumentSubmission.Domain.pdb
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Domain\obj\Debug\net10.0\CountryDocumentSubmission.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Domain\obj\Debug\net10.0\CountryDocumentSubmission.Domain.AssemblyInfoInputs.cache
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Domain\obj\Debug\net10.0\CountryDocumentSubmission.Domain.AssemblyInfo.cs
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Domain\obj\Debug\net10.0\CountryDocumentSubmission.Domain.csproj.CoreCompileInputs.cache
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Domain\obj\Debug\net10.0\CountryDocumentSubmission.Domain.dll
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Domain\obj\Debug\net10.0\refint\CountryDocumentSubmission.Domain.dll
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Domain\obj\Debug\net10.0\CountryDocumentSubmission.Domain.pdb
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Domain\obj\Debug\net10.0\ref\CountryDocumentSubmission.Domain.dll

@@ -1,0 +1,15 @@
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Application\bin\Debug\net10.0\CountryDocumentSubmission.Application.deps.json
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Application\bin\Debug\net10.0\CountryDocumentSubmission.Application.dll
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Application\bin\Debug\net10.0\CountryDocumentSubmission.Application.pdb
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Application\bin\Debug\net10.0\CountryDocumentSubmission.Domain.dll
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Application\bin\Debug\net10.0\CountryDocumentSubmission.Domain.pdb
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Application\obj\Debug\net10.0\CountryDocumentSubmission.Application.csproj.AssemblyReference.cache
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Application\obj\Debug\net10.0\CountryDocumentSubmission.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Application\obj\Debug\net10.0\CountryDocumentSubmission.Application.AssemblyInfoInputs.cache
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Application\obj\Debug\net10.0\CountryDocumentSubmission.Application.AssemblyInfo.cs
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Application\obj\Debug\net10.0\CountryDocumentSubmission.Application.csproj.CoreCompileInputs.cache
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Application\obj\Debug\net10.0\CountryD.43C43DCE.Up2Date
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Application\obj\Debug\net10.0\CountryDocumentSubmission.Application.dll
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Application\obj\Debug\net10.0\refint\CountryDocumentSubmission.Application.dll
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Application\obj\Debug\net10.0\CountryDocumentSubmission.Application.pdb
+C:\Users\VSINGAB1\country-document-submission-api\src\CountryDocumentSubmission.Application\obj\Debug\net10.0\ref\CountryDocumentSubmission.Application.dll

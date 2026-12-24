@@ -1,0 +1,6 @@
+{
+  "CountryDocumentSubmission.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\VSINGAB1\\country-document-submission-api\\src\\CountryDocumentSubmission.Api",
+  "CountryDocumentSubmission.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\VSINGAB1\\country-document-submission-api\\src\\CountryDocumentSubmission.Application",
+  "CountryDocumentSubmission.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\VSINGAB1\\country-document-submission-api\\src\\CountryDocumentSubmission.Domain",
+  "CountryDocumentSubmission.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\VSINGAB1\\country-document-submission-api\\src\\CountryDocumentSubmission.Infrastructure"
+}
